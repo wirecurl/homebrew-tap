@@ -1,6 +1,6 @@
 cask "ferge" do
-  version "0.1.0"
-  sha256 "5088ac58902fce4984db07a1ea15235d077240882c4c0a3b197716a79eb9c896"
+  version "0.2.0"
+  sha256 "a32c5a4c10391a4b92de617ed6dc36c9cadd095a382b377a3949b9a220317a8e"
 
   url "https://github.com/wirecurl/ferge/releases/download/v#{version}/ferge-#{version}-macos.dmg"
   name "ferge"
